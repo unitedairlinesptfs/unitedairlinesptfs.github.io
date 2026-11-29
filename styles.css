@@ -10,6 +10,7 @@
   --soft: #f4f8fc;
   --line: #e1e9f1;
   --gold: #f1bd59;
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
   font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   scroll-behavior: smooth;
 }
@@ -56,7 +57,7 @@ p {
 h1,
 h2,
 h3 {
-  font-family: inherit;
+  font-family: var(--font-display);
 }
 
 .site-header {
@@ -3132,4 +3133,32 @@ h3 {
   .crew-preview-card:hover .crew-preview-photo img {
     transform: none !important;
   }
+}
+
+.hero h1,
+.subpage-hero h1,
+.about-hero h1,
+.partners-hero h1,
+.display-heading,
+.about-purpose-heading .display-heading,
+.journey-heading .display-heading,
+.partner-preview-copy .display-heading,
+.section-title,
+.section-heading .section-title,
+.partners-intro-row .section-title,
+.crew-preview-heading .section-title,
+.story-band h2,
+.about-cta h2,
+.about-community-copy h2,
+.partner-profile-content h3 {
+  letter-spacing: -.015em;
+}
+
+.value-card h3,
+.principle-card h3,
+.journey-step h3,
+.partner-value h3,
+.credit-name,
+.crew-preview-info strong {
+  letter-spacing: 0;
 }
