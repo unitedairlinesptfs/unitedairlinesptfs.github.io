@@ -3,151 +3,127 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#071d49">
-    <meta name="description" content="Fly together with United Airlines PTFS, an independent virtual airline community for Pilot Training Flight Simulator.">
+    <meta name="theme-color" content="#061b3b">
+    <meta name="description" content="United Airlines PTFS is an independent virtual airline community for Pilot Training Flight Simulator. Find your crew and take to the skies.">
     <title>United Airlines PTFS | Fly together</title>
     <link rel="icon" href="assets/united-globe.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
+    <script src="motion.js" defer></script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#" aria-label="United Airlines PTFS home">
-        <img src="assets/united-globe.png" alt="" width="44" height="44">
-        <span class="brand-name">UNITED <span>AIRLINES PTFS</span></span>
-      </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#operations">Operations</a>
-        <a href="#community">Community</a>
-      </nav>
-      <a class="header-cta" href="https://www.roblox.com/discover/?Keyword=Pilot%20Training%20Flight%20Simulator" target="_blank" rel="noreferrer">
-        Play PTFS <span aria-hidden="true">↗</span>
-      </a>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="United Airlines PTFS home">
+          <img src="assets/united-globe.png" alt="" width="42" height="42">
+          <span class="brand-name">UNITED <span>AIRLINES PTFS</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="credits.html">Credits</a>
+        </nav>
+        <a class="header-cta" href="https://www.roblox.com/discover/?Keyword=Pilot%20Training%20Flight%20Simulator" target="_blank" rel="noreferrer">
+          Play PTFS <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </header>
 
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR JOURNEY STARTS HERE</p>
-          <h1 id="hero-title">A little closer<br>to <span>everywhere.</span></h1>
-          <p class="hero-intro">Take to the skies with United Airlines PTFS, an independent virtual airline community made for shared flights, new friendships, and the joy of aviation.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#operations">Explore our operations <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#about">Get to know us <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-note">
-            <span class="note-icon" aria-hidden="true">✦</span>
-            <p><strong>Made for every kind of pilot.</strong><br>Whether it’s your first takeoff or your hundredth landing.</p>
-          </div>
-        </div>
-
-        <div class="flight-card" aria-label="Illustration of a sample flight plan">
-          <div class="card-topline">
-            <span class="live-indicator"><i></i> FLIGHT PLAN</span>
-            <span class="flight-number">UA · PTFS</span>
-          </div>
-          <div class="route-map" aria-hidden="true">
-            <svg viewBox="0 0 520 230" role="presentation">
-              <path class="map-grid" d="M0 50h520M0 115h520M0 180h520M80 0v230M180 0v230M280 0v230M380 0v230M480 0v230" />
-              <path class="route-line" d="M87 153 C152 40 270 34 424 103" />
-              <circle class="route-point" cx="87" cy="153" r="7" />
-              <circle class="route-point destination" cx="424" cy="103" r="7" />
-              <circle class="route-halo" cx="87" cy="153" r="15" />
-              <circle class="route-halo" cx="424" cy="103" r="15" />
-              <path class="plane-mark" d="M259 53l10 11 23 5-2 5-21-2-2 17-5 2-4-19-17-7 1-4 17 2z" />
-            </svg>
-            <span class="map-label label-origin">ORD <small>CHICAGO</small></span>
-            <span class="map-label label-destination">SFO <small>SAN FRANCISCO</small></span>
-            <div class="map-caption"><span>ROUTE PREVIEW</span><span>UNITED STATES</span></div>
-          </div>
-          <div class="flight-details">
-            <div>
-              <span class="detail-label">A GOOD DAY TO FLY</span>
-              <strong>Where will you go?</strong>
+        <img class="hero-image" src="assets/ptfs-hero.png" alt="A United Airlines aircraft at the terminal in Pilot Training Flight Simulator" fetchpriority="high">
+        <div class="hero-shade"></div>
+        <div class="hero-inner">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow"><span class="eyebrow-mark"></span> UNITED AIRLINES · PTFS COMMUNITY</p>
+            <h1 id="hero-title">The sky feels<br>closer <span>together.</span></h1>
+            <p class="hero-intro">Find your crew, take the controls, and make every flight in Pilot Training Flight Simulator one to remember.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="about.html">Discover our story <span aria-hidden="true">→</span></a>
+              <a class="button button-ghost" href="https://www.roblox.com/discover/?Keyword=Pilot%20Training%20Flight%20Simulator" target="_blank" rel="noreferrer">Open PTFS <span aria-hidden="true">↗</span></a>
             </div>
-            <span class="detail-plane" aria-hidden="true">✈</span>
           </div>
-          <div class="card-footer">
-            <span><b>01</b> Find your crew</span>
-            <span><b>02</b> Pick a destination</span>
-            <span><b>03</b> Enjoy the flight</span>
-          </div>
+          <a class="scroll-cue" href="#welcome"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+          <span class="hero-caption">A UNITED-INSPIRED FLIGHT IN PTFS</span>
         </div>
-        <div class="hero-decoration" aria-hidden="true"></div>
       </section>
 
-      <section class="trust-strip" aria-label="Community values">
-        <span>THE SKY IS BETTER TOGETHER</span>
-        <div><i>✳</i> Friendly flying</div>
-        <div><i>✳</i> All experience levels</div>
-        <div><i>✳</i> Built around PTFS</div>
-      </section>
-
-      <section class="about section-wrap" id="about">
-        <div class="section-kicker">WELCOME ABOARD <span>—</span> UNITED AIRLINES PTFS</div>
-        <div class="about-layout">
-          <h2>More than a flight.<br><span>It’s who you fly with.</span></h2>
-          <div class="about-copy">
-            <p>We bring the United spirit to Pilot Training Flight Simulator: a place to share the skies, learn from one another, and make every flight more memorable.</p>
-            <p>New to aviation or already a seasoned captain? There’s a seat for you here.</p>
+      <section class="welcome section section-wrap" id="welcome" aria-labelledby="welcome-title">
+        <div class="section-label" data-reveal><span>01</span> WELCOME ABOARD</div>
+        <div class="welcome-grid">
+          <h2 class="display-heading" id="welcome-title" data-reveal>Made for the<br><span>love of flying.</span></h2>
+          <div class="welcome-copy" data-reveal>
+            <p>United Airlines PTFS is an independent virtual airline community inspired by the spirit of United and built around the fun of Pilot Training Flight Simulator.</p>
+            <p>We believe the best part of a flight is sharing it. New to the skies or a confident captain, you’re welcome here.</p>
+            <a class="arrow-link" href="about.html">More about our community <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
 
-      <section class="operations" id="operations">
+      <section class="values-section" aria-labelledby="values-title">
         <div class="section-wrap">
-          <div class="section-heading">
+          <div class="section-heading" data-reveal>
             <div>
-              <div class="section-kicker">YOUR NEXT CHAPTER</div>
-              <h2>Make the skies yours.</h2>
+              <div class="section-label"><span>02</span> THE WAY WE FLY</div>
+              <h2 class="section-title" id="values-title">A place for every kind of pilot.</h2>
             </div>
-            <p>Bring your curiosity. We’ll bring the flight plan.</p>
+            <p>Bring your curiosity. The rest comes one flight at a time.</p>
           </div>
-          <div class="operation-grid">
-            <article class="operation-card">
-              <div class="operation-icon icon-blue" aria-hidden="true">✈</div>
-              <span class="card-index">01 / FLY</span>
-              <h3>Take off together</h3>
-              <p>Enjoy the best part of PTFS with other aviation fans, from pushback to touchdown.</p>
+          <div class="values-grid">
+            <article class="value-card" data-reveal>
+              <span class="value-number">01</span>
+              <span class="value-icon icon-flight" aria-hidden="true">↗</span>
+              <h3>Fly together</h3>
+              <p>Share the skies with people who are just as excited about aviation as you are.</p>
             </article>
-            <article class="operation-card">
-              <div class="operation-icon icon-gold" aria-hidden="true">✦</div>
-              <span class="card-index">02 / LEARN</span>
-              <h3>Find your wings</h3>
-              <p>Share tips, practice procedures, and build confidence at your own pace.</p>
+            <article class="value-card" data-reveal>
+              <span class="value-number">02</span>
+              <span class="value-icon icon-learn" aria-hidden="true">✳</span>
+              <h3>Learn as you go</h3>
+              <p>Trade tips, build confidence, and enjoy the process at your own pace.</p>
             </article>
-            <article class="operation-card">
-              <div class="operation-icon icon-sky" aria-hidden="true">⌖</div>
-              <span class="card-index">03 / EXPLORE</span>
-              <h3>Go somewhere new</h3>
-              <p>Pick a destination, plan a route, and make the whole journey part of the fun.</p>
+            <article class="value-card" data-reveal>
+              <span class="value-number">03</span>
+              <span class="value-icon icon-explore" aria-hidden="true">⌖</span>
+              <h3>Explore your way</h3>
+              <p>Choose a destination, make a plan, and let the journey be yours.</p>
             </article>
           </div>
-          <p class="operation-footnote">Flight plans and destinations are community-led and may vary.</p>
         </div>
       </section>
 
-      <section class="community section-wrap" id="community">
-        <div class="community-panel">
-          <div class="community-mark"><img src="assets/united-globe.png" alt="" width="72" height="72"></div>
-          <div class="community-copy">
-            <div class="section-kicker">READY WHEN YOU ARE</div>
-            <h2>Your seat is waiting.</h2>
-            <p>Open PTFS, find your people, and let’s make something of the journey.</p>
-          </div>
-          <a class="button button-light" href="https://www.roblox.com/discover/?Keyword=Pilot%20Training%20Flight%20Simulator" target="_blank" rel="noreferrer">Find PTFS on Roblox <span aria-hidden="true">↗</span></a>
-          <div class="community-swoosh" aria-hidden="true"></div>
+      <section class="story-band">
+        <div class="story-band-art" aria-hidden="true"><span>UA</span></div>
+        <div class="story-band-copy" data-reveal>
+          <div class="section-label section-label-light"><span>03</span> INDEPENDENT. COMMUNITY-LED.</div>
+          <h2>Every great journey<br>starts with a crew.</h2>
+          <p>We’re here to make PTFS more welcoming, more memorable, and more fun—one shared flight at a time.</p>
+          <a class="button button-outline-light" href="about.html">Get to know us <span aria-hidden="true">→</span></a>
         </div>
+      </section>
+
+      <section class="closing section-wrap" data-reveal>
+        <div>
+          <div class="section-label"><span>04</span> YOUR NEXT FLIGHT</div>
+          <h2 class="section-title">Ready when you are.</h2>
+          <p>Open PTFS and take the first step toward your next adventure.</p>
+        </div>
+        <a class="button button-blue" href="https://www.roblox.com/discover/?Keyword=Pilot%20Training%20Flight%20Simulator" target="_blank" rel="noreferrer">Find PTFS on Roblox <span aria-hidden="true">↗</span></a>
       </section>
     </main>
 
     <footer class="site-footer">
-      <a class="brand footer-brand" href="#" aria-label="United Airlines PTFS home">
-        <img src="assets/united-globe.png" alt="" width="36" height="36">
-        <span class="brand-name">UNITED <span>AIRLINES PTFS</span></span>
-      </a>
-      <p>Independent fan community. Not affiliated with or endorsed by United Airlines, Roblox, or the PTFS developers.</p>
-      <span class="copyright">© 2026 UNITED AIRLINES PTFS</span>
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="United Airlines PTFS home">
+          <img src="assets/united-globe.png" alt="" width="38" height="38">
+          <span class="brand-name">UNITED <span>AIRLINES PTFS</span></span>
+        </a>
+        <p class="footer-disclaimer">An independent fan community. Not affiliated with or endorsed by United Airlines, Roblox, or the PTFS developers.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="about.html">About</a>
+          <a href="credits.html">Credits</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>© 2026 UNITED AIRLINES PTFS</span><a href="#top">BACK TO TOP ↑</a></div>
     </footer>
   </body>
 </html>
