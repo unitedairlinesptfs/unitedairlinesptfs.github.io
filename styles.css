@@ -2284,6 +2284,7 @@ h3 {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
   overflow: hidden;
+  margin-bottom: 20px;
   border: 1px solid #dfe8f0;
   border-radius: 5px;
   background:
@@ -2363,8 +2364,9 @@ h3 {
   height: 72px;
   border: 1px solid rgb(0 0 0 / 8%);
   border-radius: 4px;
-  background: #000;
-  object-fit: cover;
+  padding: 5px;
+  background: white;
+  object-fit: contain;
 }
 
 .partner-status {
