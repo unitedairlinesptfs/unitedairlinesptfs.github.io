@@ -52,6 +52,7 @@
     }
     </script>
     <script src="motion.js" defer></script>
+    <script src="discord-auth.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -67,15 +68,17 @@
           <a class="nav-link" href="partners.html">Partners</a>
           <a class="nav-link" href="credits.html">Credits</a>
         </nav>
-        <button class="header-cta discord-header-cta" type="button" disabled aria-label="Discord sign-in temporarily paused">
-          <span class="discord-header-label">Discord sign-in paused</span>
-          <span class="discord-header-short">Paused</span>
+        <button class="header-cta discord-header-cta" type="button" data-discord-auth aria-label="Sign in with Discord">
+          <img class="discord-header-logo" src="assets/discord-logo.png" alt="" width="22" height="22">
+          <span class="discord-header-label">Sign in with Discord</span>
+          <span class="discord-header-short">Sign in</span>
+          <span class="discord-header-status" aria-hidden="true"></span>
         </button>
       </div>
     </header>
     <aside class="affiliation-banner" role="note">
       <strong>Unofficial PTFS fan community</strong>
-      <span>Not affiliated with or endorsed by United Airlines. Discord sign-in is temporarily paused.</span>
+      <span>Not affiliated with or endorsed by United Airlines.</span>
     </aside>
 
     <main id="main-content" tabindex="-1">
