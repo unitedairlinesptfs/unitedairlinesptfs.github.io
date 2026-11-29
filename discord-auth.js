@@ -227,6 +227,21 @@
     renderSignedIn(user);
   }
 
+  async function beginSignIn() {
+    if (authPending) return;
+
+    authPending = true;
+    authButtons.forEach((control) => { control.disabled = true; });
+    try {
+      await startSignIn();
+    } catch (error) {
+      console.error("Discord sign-in could not start:", error);
+      showNotice(error instanceof Error ? error.message : "Discord sign-in could not start.", true);
+      authButtons.forEach((control) => { control.disabled = false; });
+      authPending = false;
+    }
+  }
+
   for (const button of authButtons) {
     button.addEventListener("click", async () => {
       if (button.dataset.authenticated === "true") {
@@ -235,28 +250,30 @@
         showNotice("Signed out of Discord on this browser session.");
         return;
       }
-      if (authPending) return;
 
-      authPending = true;
-      authButtons.forEach((control) => { control.disabled = true; });
-      try {
-        await startSignIn();
-      } catch (error) {
-        console.error("Discord sign-in could not start:", error);
-        showNotice(error instanceof Error ? error.message : "Discord sign-in could not start.", true);
-        authButtons.forEach((control) => { control.disabled = false; });
-        authPending = false;
-      }
+      await beginSignIn();
     });
   }
 
   (async () => {
     try {
       const handlingCallback = await completeSignIn();
-      if (!handlingCallback) await restoreSession();
+      if (handlingCallback) return;
+
+      const url = new URL(window.location.href);
+      if (url.searchParams.get("login") === "discord") {
+        url.searchParams.delete("login");
+        window.history.replaceState(null, document.title, `${url.pathname}${url.search}${url.hash}`);
+        await beginSignIn();
+        return;
+      }
+
+      await restoreSession();
     } catch (error) {
       console.error("Discord sign-in failed:", error);
       showNotice(error instanceof Error ? error.message : "Discord sign-in failed. Please try again.", true);
+      authButtons.forEach((control) => { control.disabled = false; });
+      authPending = false;
     }
   })();
 })();
