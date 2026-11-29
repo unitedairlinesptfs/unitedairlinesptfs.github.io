@@ -940,6 +940,7 @@ h3 {
 .credit-card {
   position: relative;
   overflow: hidden;
+  transform-origin: center top;
   border: 1px solid var(--line);
   border-radius: 8px;
   background:
@@ -974,6 +975,7 @@ h3 {
 .credit-card[open] {
   border-color: #c6dced;
   box-shadow: 0 18px 42px rgb(13 44 75 / 10%);
+  transform: translateY(-5px) scale(1.015);
 }
 
 .credit-index {
@@ -1077,6 +1079,8 @@ h3 {
   min-height: 0;
   overflow: hidden;
   padding: 0 27px;
+  transform: translateY(-8px);
+  transition: transform .38s cubic-bezier(.2, .7, .2, 1);
 }
 
 .credit-bio p {
@@ -1095,10 +1099,93 @@ h3 {
   opacity: 1;
 }
 
+.credit-card:hover .credit-bio-inner,
+.credit-card:focus-within .credit-bio-inner,
+.credit-card[open] .credit-bio-inner {
+  transform: translateY(0);
+}
+
 .credit-card[open] .credit-hint,
 .credit-card:hover .credit-hint,
 .credit-card:focus-within .credit-hint {
   color: var(--bright-blue);
+}
+
+.credits-discord {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 24px;
+  margin-top: 25px;
+  border: 1px solid #dfe8f0;
+  border-radius: 6px;
+  background: linear-gradient(110deg, #f5f9fc, #fff);
+}
+
+.credits-discord-label {
+  color: var(--bright-blue);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.credits-discord-copy h3 {
+  margin: 4px 0 3px;
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+.credits-discord-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.discord-signin-button {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex: 0 0 auto;
+  padding: 7px 12px;
+  border: 1px solid #d9e2eb;
+  border-radius: 4px;
+  color: #64758a;
+  background: #edf2f6;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: not-allowed;
+  opacity: .78;
+}
+
+.discord-signin-button:disabled {
+  color: #64758a;
+}
+
+.discord-signin-mark {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: #5865f2;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.discord-signin-status {
+  padding-left: 9px;
+  border-left: 1px solid #d0dbe5;
+  color: #8090a1;
+  font-size: 9px;
+  font-weight: 600;
 }
 
 .credits-thanks {
@@ -1289,6 +1376,14 @@ h3 {
 .motion-ready [data-reveal].is-visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+.motion-ready .credit-card.is-visible:hover,
+.motion-ready .credit-card.is-visible:focus-within,
+.motion-ready .credit-card.is-visible[open] {
+  transform: translateY(-5px) scale(1.015);
+  transition-duration: .32s;
+  transition-delay: 0ms;
 }
 
 @keyframes image-settle {
@@ -1708,6 +1803,25 @@ h3 {
 
   .credit-bio-inner {
     padding: 0 22px;
+  }
+
+  .credits-discord {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+    padding: 19px;
+  }
+
+  .discord-signin-button {
+    align-self: flex-start;
+    gap: 7px;
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .discord-signin-status {
+    padding-left: 7px;
+    font-size: 8px;
   }
 
   .credits-thanks {
