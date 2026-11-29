@@ -1018,6 +1018,176 @@ h3 {
   text-align: center;
 }
 
+.partners-hero {
+  background:
+    radial-gradient(ellipse at 82% 44%, rgb(33 142 201 / 38%), transparent 43%),
+    linear-gradient(112deg, #061b3b, #10476f);
+}
+
+.partners-section {
+  padding-top: 96px;
+  padding-bottom: 105px;
+}
+
+.partners-intro {
+  margin-bottom: 36px;
+}
+
+.partners-intro-row {
+  display: grid;
+  grid-template-columns: 1fr .68fr;
+  align-items: end;
+  gap: 10%;
+  margin-top: 18px;
+}
+
+.partners-intro-row .section-title {
+  margin: 0;
+}
+
+.partners-intro-row > p {
+  max-width: 390px;
+  margin: 0 0 3px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.partner-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(310px, .8fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 22px 55px rgb(13 44 75 / 8%);
+}
+
+.partner-photo-wrap {
+  position: relative;
+  min-height: 390px;
+  overflow: hidden;
+  background: #dceaf3;
+}
+
+.partner-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  object-fit: cover;
+  object-position: center;
+  transition: transform .65s cubic-bezier(.2, .7, .2, 1);
+}
+
+.partner-feature:hover .partner-photo {
+  transform: scale(1.025);
+}
+
+.partner-photo-wrap::after {
+  position: absolute;
+  inset: 52% 0 0;
+  background: linear-gradient(0deg, rgb(5 21 42 / 62%), transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.partner-photo-label {
+  position: absolute;
+  z-index: 1;
+  bottom: 20px;
+  left: 23px;
+  color: white;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.partner-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 43px 38px;
+}
+
+.partner-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 8px 10px;
+  border: 1px solid #dce9f3;
+  border-radius: 2px;
+  color: #54718c;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.partner-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #5da878;
+}
+
+.partner-index {
+  margin-top: 31px;
+  color: var(--bright-blue);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+.partner-details h3 {
+  margin: 10px 0 12px;
+  color: var(--navy);
+  font-size: clamp(24px, 2.5vw, 33px);
+  font-weight: 600;
+  letter-spacing: -.05em;
+  line-height: 1.15;
+}
+
+.partner-details > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.85;
+}
+
+.partner-divider {
+  height: 1px;
+  margin: 25px 0 16px;
+  background: var(--line);
+}
+
+.partner-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.partner-meta span {
+  color: #8998a9;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.partner-meta strong {
+  color: #344a63;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.partners-note {
+  margin: 19px 0 0;
+  color: #8290a1;
+  font-size: 10px;
+  line-height: 1.7;
+  text-align: center;
+}
+
 .motion-ready [data-reveal] {
   opacity: 0;
   transform: translateY(24px);
@@ -1096,6 +1266,18 @@ h3 {
   .subpage-watermark {
     right: 0;
   }
+
+  .partner-feature {
+    grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
+  }
+
+  .partner-photo-wrap {
+    min-height: 350px;
+  }
+
+  .partner-details {
+    padding: 34px 26px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1133,13 +1315,13 @@ h3 {
   .main-nav {
     grid-column: 1 / -1;
     justify-content: center;
-    gap: clamp(27px, 11vw, 54px);
+    gap: clamp(14px, 5vw, 26px);
     margin: 0;
   }
 
   .nav-link {
     padding: 14px 0 16px;
-    font-size: 10px;
+    font-size: 9px;
   }
 
   .nav-link::after {
@@ -1431,6 +1613,54 @@ h3 {
 
   .credits-thanks {
     line-height: 1.75;
+  }
+
+  .partners-section {
+    padding-top: 72px;
+    padding-bottom: 78px;
+  }
+
+  .partners-intro {
+    margin-bottom: 23px;
+  }
+
+  .partners-intro-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 19px;
+  }
+
+  .partners-intro-row .section-title {
+    font-size: 31px;
+  }
+
+  .partners-intro-row > p {
+    font-size: 11px;
+  }
+
+  .partner-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-photo-wrap {
+    min-height: 0;
+    aspect-ratio: 1.55;
+  }
+
+  .partner-details {
+    padding: 25px 21px 27px;
+  }
+
+  .partner-index {
+    margin-top: 22px;
+  }
+
+  .partner-details h3 {
+    font-size: 27px;
+  }
+
+  .partners-note {
+    text-align: left;
   }
 }
 
