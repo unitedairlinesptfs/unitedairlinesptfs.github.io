@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#061b3b">
+    <meta name="author" content="Iancodes">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="description" content="Browse United Airlines PTFS flights that have been created and published, or request a route for the operations team to review.">
+    <meta name="keywords" content="United Airlines PTFS booking, PTFS flight booking, Pilot Training Flight Simulator flights">
+    <title>Flight Booking | United Airlines PTFS</title>
+    <link rel="canonical" href="https://unitedairlinesptfs.github.io/booking.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="United Airlines PTFS">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Flight Booking | United Airlines PTFS">
+    <meta property="og:description" content="Book only published United Airlines PTFS flights, or request a route for the team to review.">
+    <meta property="og:url" content="https://unitedairlinesptfs.github.io/booking.html">
+    <meta property="og:image" content="https://unitedairlinesptfs.github.io/assets/ptfs-hero.png">
+    <meta property="og:image:alt" content="United Airlines PTFS aircraft in Pilot Training Flight Simulator">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Flight Booking | United Airlines PTFS">
+    <meta name="twitter:description" content="Book only published United Airlines PTFS flights, or request a route for the team to review.">
+    <meta name="twitter:image" content="https://unitedairlinesptfs.github.io/assets/ptfs-hero.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/united-globe.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="motion.js" defer></script>
+    <script src="discord-auth.js" defer></script>
+    <script src="booking.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="United Airlines PTFS home">
+          <img src="assets/united-globe.png" alt="" width="42" height="42">
+          <span class="brand-name">UNITED <span>AIRLINES PTFS</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="booking.html" aria-current="page">Booking</a>
+          <a class="nav-link" href="partners.html">Partners</a>
+          <a class="nav-link" href="credits.html">Credits</a>
+        </nav>
+        <button class="header-cta discord-header-cta" type="button" data-discord-auth aria-label="Sign in with Discord">
+          <img class="discord-header-logo" src="assets/discord-logo.png" alt="" width="22" height="22">
+          <span class="discord-header-label">Sign in with Discord</span>
+          <span class="discord-header-short">Sign in</span>
+          <span class="discord-header-status" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+    <aside class="affiliation-banner" role="note">
+      <strong>Unofficial PTFS fan community</strong>
+      <span>Not affiliated with or endorsed by United Airlines.</span>
+    </aside>
+
+    <main id="main-content" class="booking-page" tabindex="-1" data-booking-api-base="">
+      <section class="booking-hero" aria-labelledby="page-title">
+        <div class="booking-hero-inner" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-mark"></span> UNITED AIRLINES PTFS · FLIGHT OPERATIONS</p>
+          <h1 id="page-title">Your next flight<br><span>starts here.</span></h1>
+          <p>Browse flights created by our team and request a seat, or suggest a route for operations to review.</p>
+          <a class="button button-light" href="#published-flights">Browse published flights <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="booking-hero-art" aria-hidden="true"><span>UA</span></div>
+      </section>
+
+      <section class="booking-status-wrap" aria-label="Booking system status">
+        <div id="booking-system-status" class="booking-system-status" role="status" aria-live="polite">
+          Booking system is not connected yet. No bookings or route requests are being submitted.
+        </div>
+      </section>
+
+      <section class="booking-section" id="published-flights" aria-labelledby="published-title">
+        <div class="section-wrap">
+          <div class="booking-section-heading" data-reveal>
+            <div>
+              <div class="section-label"><span>01</span> FLIGHTS READY TO BOOK</div>
+              <h2 class="section-title" id="published-title">Published flights.</h2>
+            </div>
+            <p>Only flights created and published by the operations team will appear here. Requests and drafts are never listed as bookable flights.</p>
+          </div>
+          <div id="published-flight-list" class="published-flight-list" aria-live="polite">
+            <div class="booking-empty-state">
+              <span class="booking-empty-mark" aria-hidden="true">✈</span>
+              <h3>Published flights will appear here</h3>
+              <p>Connect the booking service to load the schedule. Only flights created and published by operations will be shown.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking-request-section" id="request-a-route" aria-labelledby="route-request-title">
+        <div class="section-wrap booking-request-grid">
+          <div class="booking-request-copy" data-reveal>
+            <div class="section-label section-label-light"><span>02</span> SUGGEST A ROUTE</div>
+            <h2 class="section-title" id="route-request-title">Have a route in mind?</h2>
+            <p>Send a suggestion to the operations team. A suggestion is not a flight booking: it appears in the schedule only after staff review, create, and publish the flight.</p>
+            <div class="booking-trust-note"><span aria-hidden="true">✓</span> Sign in with Discord to submit or book. The booking API must verify your identity.</div>
+          </div>
+          <form id="route-request-form" class="route-request-form" data-reveal>
+            <div class="booking-form-heading">
+              <span>ROUTE SUGGESTION</span>
+              <p>Tell us what you’d like to fly.</p>
+            </div>
+            <div class="booking-form-row">
+              <label>Departure airport
+                <input name="departureIcao" type="text" inputmode="latin" autocomplete="off" minlength="4" maxlength="4" pattern="[A-Za-z]{4}" placeholder="e.g. KSFO" required>
+              </label>
+              <label>Arrival airport
+                <input name="arrivalIcao" type="text" inputmode="latin" autocomplete="off" minlength="4" maxlength="4" pattern="[A-Za-z]{4}" placeholder="e.g. KJFK" required>
+              </label>
+            </div>
+            <div class="booking-form-row">
+              <label>Preferred date
+                <input name="preferredDate" type="date">
+              </label>
+              <label>Aircraft preference
+                <input name="aircraftType" type="text" maxlength="80" placeholder="Optional">
+              </label>
+            </div>
+            <label>Additional details
+              <textarea name="notes" rows="3" maxlength="500" placeholder="Anything operations should know? (optional)"></textarea>
+            </label>
+            <button class="button button-blue" type="submit" disabled>Request this route <span aria-hidden="true">→</span></button>
+            <p class="booking-form-footnote">Submitting a route suggestion does not create a flight or guarantee a booking.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html" aria-label="United Airlines PTFS home">
+          <img src="assets/united-globe.png" alt="" width="38" height="38">
+          <span class="brand-name">UNITED <span>AIRLINES PTFS</span></span>
+        </a>
+        <p class="footer-disclaimer">An independent fan community. Not affiliated with or endorsed by United Airlines, Roblox, or the PTFS developers.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="about.html">About</a>
+          <a href="booking.html">Booking</a>
+          <a href="partners.html">Partners</a>
+          <a href="credits.html">Credits</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>© 2026 UNITED AIRLINES PTFS</span><a href="#top">BACK TO TOP ↑</a></div>
+    </footer>
+  </body>
+</html>

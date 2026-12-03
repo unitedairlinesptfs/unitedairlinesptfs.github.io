@@ -3234,3 +3234,397 @@ h3 {
 .crew-preview-info strong {
   letter-spacing: 0;
 }
+
+.booking-hero {
+  position: relative;
+  display: flex;
+  min-height: 390px;
+  align-items: center;
+  overflow: hidden;
+  padding: 72px 9%;
+  color: white;
+  background:
+    radial-gradient(ellipse at 82% 25%, rgb(28 139 205 / 35%), transparent 38%),
+    linear-gradient(112deg, #061b3b, #10476f);
+}
+
+.booking-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+}
+
+.booking-hero h1 {
+  margin: 15px 0;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 500;
+  letter-spacing: -.025em;
+  line-height: .98;
+}
+
+.booking-hero h1 span {
+  color: #82c8f2;
+}
+
+.booking-hero-inner > p:not(.eyebrow) {
+  max-width: 580px;
+  margin: 20px 0 25px;
+  color: rgb(237 246 253 / 78%);
+  font-size: 15px;
+}
+
+.booking-hero-art {
+  position: absolute;
+  top: 50%;
+  right: 12%;
+  display: grid;
+  width: 250px;
+  height: 250px;
+  place-items: center;
+  border: 1px solid rgb(205 233 252 / 23%);
+  border-radius: 50%;
+  color: rgb(255 255 255 / 12%);
+  transform: translateY(-50%);
+}
+
+.booking-hero-art::before,
+.booking-hero-art::after {
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgb(205 233 252 / 17%);
+  border-radius: 50%;
+  content: "";
+}
+
+.booking-hero-art::after {
+  inset: 38px;
+}
+
+.booking-hero-art span {
+  font-family: var(--font-display);
+  font-size: 88px;
+  font-weight: 600;
+}
+
+.booking-status-wrap {
+  padding: 20px 7% 0;
+}
+
+.booking-system-status {
+  max-width: 1200px;
+  padding: 14px 18px;
+  border: 1px solid #d5e5f1;
+  border-left: 3px solid var(--bright-blue);
+  margin: 0 auto;
+  color: #23435f;
+  background: #edf6fc;
+  font-size: 13px;
+}
+
+.booking-system-status.is-error {
+  border-color: #efcaca;
+  border-left-color: #bd3232;
+  color: #762727;
+  background: #fff5f5;
+}
+
+.booking-section {
+  padding: 74px 0 86px;
+}
+
+.booking-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.booking-section-heading .section-title {
+  margin: 12px 0 0;
+}
+
+.booking-section-heading > p {
+  max-width: 450px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.published-flight-list {
+  display: grid;
+  gap: 14px;
+}
+
+.booking-empty-state {
+  padding: 42px 24px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--soft);
+  text-align: center;
+}
+
+.booking-empty-mark {
+  display: inline-grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--blue);
+  background: #e4f2fc;
+  font-size: 20px;
+}
+
+.booking-empty-state h3 {
+  margin: 12px 0 5px;
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.booking-empty-state p,
+.booking-loading {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.booking-loading {
+  padding: 20px 0;
+}
+
+.published-flight-card {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) minmax(260px, 1.4fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 23px 26px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 12px 34px rgb(13 44 75 / 5%);
+}
+
+.published-flight-route,
+.published-flight-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.published-flight-callsign {
+  color: var(--bright-blue);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.published-flight-route strong {
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.published-flight-details {
+  gap: 4px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.published-flight-book {
+  border: 0;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.published-flight-book:disabled,
+.route-request-form button:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+.booking-request-section {
+  padding: 76px 0 88px;
+  color: white;
+  background:
+    radial-gradient(ellipse at 88% 18%, rgb(13 109 181 / 35%), transparent 40%),
+    var(--navy);
+}
+
+.booking-request-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(400px, 1fr);
+  align-items: start;
+  gap: 8%;
+}
+
+.booking-request-copy .section-title {
+  margin: 14px 0 15px;
+  font-size: clamp(34px, 4vw, 48px);
+}
+
+.booking-request-copy > p {
+  max-width: 500px;
+  color: rgb(237 246 253 / 72%);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.booking-trust-note {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+  color: #d3e8f7;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.booking-trust-note span {
+  color: #79c7f1;
+  font-weight: 800;
+}
+
+.route-request-form {
+  display: grid;
+  gap: 16px;
+  padding: 27px;
+  border: 1px solid rgb(255 255 255 / 14%);
+  border-radius: 5px;
+  color: var(--ink);
+  background: white;
+  box-shadow: 0 22px 60px rgb(0 0 0 / 18%);
+}
+
+.booking-form-heading span {
+  color: var(--bright-blue);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.booking-form-heading p {
+  margin: 5px 0 0;
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-size: 24px;
+}
+
+.booking-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.route-request-form label {
+  display: grid;
+  gap: 6px;
+  color: #3a5068;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.route-request-form input,
+.route-request-form textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+  border: 1px solid #dce5ed;
+  border-radius: 3px;
+  color: var(--ink);
+  background: #fbfdff;
+  font: inherit;
+  font-size: 12px;
+}
+
+.route-request-form textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.route-request-form input:focus,
+.route-request-form textarea:focus {
+  border-color: var(--bright-blue);
+  outline: 2px solid rgb(7 129 209 / 15%);
+}
+
+.route-request-form .button {
+  justify-self: start;
+  border: 0;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.booking-form-footnote {
+  margin: -7px 0 0;
+  color: #8290a1;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .booking-hero-art {
+    right: 5%;
+    width: 190px;
+    height: 190px;
+  }
+
+  .booking-request-grid {
+    gap: 5%;
+  }
+}
+
+@media (max-width: 640px) {
+  .booking-hero {
+    min-height: 390px;
+    padding: 55px 7%;
+  }
+
+  .booking-hero-art {
+    top: auto;
+    right: 5%;
+    bottom: 8%;
+    width: 115px;
+    height: 115px;
+    transform: none;
+  }
+
+  .booking-hero-art span {
+    font-size: 42px;
+  }
+
+  .booking-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .published-flight-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .published-flight-book {
+    justify-self: start;
+  }
+
+  .booking-request-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .route-request-form {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .booking-page * {
+    scroll-behavior: auto !important;
+  }
+}
